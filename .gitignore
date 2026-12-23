@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.streamlit/secrets.toml
+*groq-key*.txt
+*.sqlite3
+*.sqlite3-*
+*.history.csv
+SQL_Connection/*.csv
+.pytest_cache/
