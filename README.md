@@ -11,7 +11,9 @@ A local employee leave-management and advisory prototype built with Python, Stre
 
 ## Run locally
 
-Python 3.13 is recommended. From the repository root:
+Download [Leave-Desk-Source.zip](./Leave-Desk-Source.zip) and extract it. Open the extracted project folder before running the commands below. The archive contains the application source, synthetic data, tests and sample policy files.
+
+Python 3.13 is recommended. From the extracted project root:
 
 ```powershell
 py -3.13 -m venv .venv
